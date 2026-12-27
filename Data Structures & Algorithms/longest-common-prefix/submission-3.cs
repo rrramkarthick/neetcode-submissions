@@ -1,0 +1,12 @@
+public class Solution {
+    public string LongestCommonPrefix(string[] strs) {
+        for(int c=0; c < strs[0].Length; c++){
+            for(int i=1; i<strs.Length; i++){
+                if(c >= strs[i].Length || strs[0][c] != strs[i][c]){
+                    return strs[0].Substring(0,c);
+                }
+            }
+        }
+        return strs[0];
+    }
+}
